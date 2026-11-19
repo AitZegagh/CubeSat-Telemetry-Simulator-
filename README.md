@@ -55,3 +55,4 @@ Start the ground station first (it listens on port 5000), then the satellite in 
 
 - Ground control UI: right now incoming packets mess up the command you're typing.
 - Use real sensors and hardware.
+- Add a solar charging feature when in the right orientation
